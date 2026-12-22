@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session Delete",
+    "description": "Adds a delete action to sessions in the sidebar. After you confirm, the session's local history is permanently removed from this device; workspace files are left untouched. Running or currently open sessions cannot be deleted; an idle session that is not open is safely closed first, then removed."
+  }
+}

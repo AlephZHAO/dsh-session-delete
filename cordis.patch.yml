@@ -1,0 +1,5 @@
+# Public plugin bundle for DeepSeek Harness 0.3.0-rc.4.
+# `name` must equal the package name in package.json; `id` is the plugin row id.
+- insert:
+    - id: dsh-session-delete
+      name: '@alephzhao/dsh-session-delete'
