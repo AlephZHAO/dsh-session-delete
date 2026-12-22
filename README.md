@@ -127,6 +127,8 @@ DSH 0.3.0-rc.4 没有官方“删除会话”接口。本插件由两部分组�
 
 本项目采用 **[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](LICENSE)**（`CC-BY-NC-SA-4.0`，署名—非商业性使用—相同方式共享 4.0 国际）。
 
+Copyright © 2026 AlephZHAO。版权与许可声明另见 [NOTICE](NOTICE)。
+
 你可以：
 
 - **分享**：复制并以任何媒介或格式分发本作品。
@@ -189,6 +191,7 @@ node -e "JSON.parse(require('fs').readFileSync('package.json','utf8'))"
 | `locale/zh.json`、`locale/en.json` | 插件管理器页面显示的中英文标题与描述 |
 | `icon.svg` | 本地图标 |
 | `LICENSE` | CC BY-NC-SA 4.0 完整许可证文本 |
+| `NOTICE` | 版权与许可归属说明 |
 
 ## 参与贡献
 
