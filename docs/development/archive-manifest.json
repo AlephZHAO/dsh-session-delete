@@ -1,0 +1,216 @@
+{
+    "schemaVersion":  1,
+    "generatedAt":  "2026-12-30T02:02:07+08:00",
+    "repository":  {
+                       "name":  "@alephzhao/dsh-session-delete",
+                       "version":  "1.0.0",
+                       "origin":  "https://github.com/AlephZHAO/dsh-session-delete.git",
+                       "runtimeCodeBaselineCommit":  "64a67df176eaf2e8c5fee629741f31ec5355bfee",
+                       "runtimeCodeBaselineShort":  "64a67df",
+                       "verifiedDsh":  "0.3.0-rc.4",
+                       "verifiedPlatform":  "Windows",
+                       "license":  "CC-BY-NC-SA-4.0",
+                       "packageNameNotIncluded":  true
+                   },
+    "notes":  [
+                  "Public handoff snapshot generated from the effective git file list (tracked plus non-ignored untracked files).",
+                  "This manifest describes files present at generation time; the manifest file itself is excluded to avoid self-hashing.",
+                  "Runtime behavior is unchanged from the baseline commit; this archive adds documentation, evidence and local research helpers only.",
+                  "The package files allowlist in package.json does not include HANDOFF.md or docs/.",
+                  "Original project documentation, screenshot crops and research helpers are provided under the repository license. Third-party software, names and documentation remain the property of their respective owners; excluded third-party materials are not redistributed."
+              ],
+    "totals":  {
+                   "fileCount":  27,
+                   "bytes":  919728
+               },
+    "files":  [
+                  {
+                      "path":  ".gitattributes",
+                      "bytes":  170,
+                      "sha256":  "e7d7c1508ff673cd05d343925cce936c5985895f2f84b6f873f3ed54ce200810"
+                  },
+                  {
+                      "path":  ".gitignore",
+                      "bytes":  220,
+                      "sha256":  "7a757941d3646e60b9691e35956c06c0473670756903eccc605066a9dc24e1e9"
+                  },
+                  {
+                      "path":  "client.js",
+                      "bytes":  41005,
+                      "sha256":  "2f42257a2e56b068c807836d1a76e922fa5dad6e9f2c74d9b029723877a60976"
+                  },
+                  {
+                      "path":  "cordis.patch.yml",
+                      "bytes":  220,
+                      "sha256":  "a127f44b36a011e81457a592599cd1edfb3afa49490674f68166bff4a019f6db"
+                  },
+                  {
+                      "path":  "docs/development/01-architecture.md",
+                      "bytes":  22145,
+                      "sha256":  "d3872ab6392cb47236d0e40e1dbcd69d0a12944901cce62987ac10e01fa13cf0"
+                  },
+                  {
+                      "path":  "docs/development/02-development-log.md",
+                      "bytes":  9392,
+                      "sha256":  "9b543bb436203952b9c634d5080218c01a7f83990d95ee381ab3d6f39d3fdb13"
+                  },
+                  {
+                      "path":  "docs/development/03-verification.md",
+                      "bytes":  11104,
+                      "sha256":  "81f401f63afa8355076c0b46965e25699b82e2e77c127c5f3efe834db8ad553b"
+                  },
+                  {
+                      "path":  "docs/development/04-maintenance.md",
+                      "bytes":  12151,
+                      "sha256":  "c9ff461739e4974d8bb07f26244b3853d60dec750ca39354ff4f8d9fa84a7f76"
+                  },
+                  {
+                      "path":  "docs/development/05-dsh-api-notes.md",
+                      "bytes":  13971,
+                      "sha256":  "115dfe4dc9848dca1300cd8b05bbca24b434da6231f37178baac104e052be13e"
+                  },
+                  {
+                      "path":  "docs/development/evidence/checks-2026-12-30.txt",
+                      "bytes":  603,
+                      "sha256":  "90640033323c710dffe5daa8561b5430ce3525f76016987c1512807e3a83d29d"
+                  },
+                  {
+                      "path":  "docs/development/evidence/final-github-install-menu.png",
+                      "bytes":  298096,
+                      "sha256":  "3f9452e3027f01aab2cf77c0d2edefe75685bb00df3c74b09853563de3e0d655"
+                  },
+                  {
+                      "path":  "docs/development/evidence/menu-with-delete.png",
+                      "bytes":  294788,
+                      "sha256":  "1da46af4d5c264945e08e2ab3d30069111748b1c0f808476c33b8f7d1dc2c7f9"
+                  },
+                  {
+                      "path":  "docs/development/evidence/README.md",
+                      "bytes":  2496,
+                      "sha256":  "169ca0af0f81f9504469673c28d882951b628dfc44c9d72ae773517597296251"
+                  },
+                  {
+                      "path":  "docs/development/evidence/sidebar-before-plugin.png",
+                      "bytes":  66354,
+                      "sha256":  "27573d4e8afb315dbf9d5fa0027561397cd7e00403309841fe60fbeb3b13ff2f"
+                  },
+                  {
+                      "path":  "docs/development/research-tools/asar-probe.js",
+                      "bytes":  4459,
+                      "sha256":  "c86828e3b43db9eee10d93de556207e32dd4e6a537917d4c6b0a563c35286050"
+                  },
+                  {
+                      "path":  "docs/development/research-tools/pkg-list.txt",
+                      "bytes":  42964,
+                      "sha256":  "4462cc983df76481017423e046e8ef4c29daf54fed9f09598ed0ba088ff60d41"
+                  },
+                  {
+                      "path":  "docs/development/research-tools/README.md",
+                      "bytes":  3953,
+                      "sha256":  "cc70081ff3dcb4a1959eb41cf9b522e9e74dca92cd9feeec1a76cf2b41237bac"
+                  },
+                  {
+                      "path":  "docs/development/verify-archive.ps1",
+                      "bytes":  9866,
+                      "sha256":  "8606d9b0bf93ba11b53f2e70e5a8773744f58aef9146da1e2e31113a0e2056cd"
+                  },
+                  {
+                      "path":  "HANDOFF.md",
+                      "bytes":  14848,
+                      "sha256":  "694ae2e860405b458b72f665801571c8d69059842a4b066f73b318ef8b74c009"
+                  },
+                  {
+                      "path":  "icon.svg",
+                      "bytes":  1063,
+                      "sha256":  "0b749f1a9161c85b5700a133598b74aa4e637d6641c6a086ed0f875314eaa6d1"
+                  },
+                  {
+                      "path":  "index.js",
+                      "bytes":  35129,
+                      "sha256":  "8f3c63a79473a8d356de208ee28d378d29a94a41110d6114557ad90ae5ff3a4c"
+                  },
+                  {
+                      "path":  "LICENSE",
+                      "bytes":  20850,
+                      "sha256":  "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd"
+                  },
+                  {
+                      "path":  "locale/en.json",
+                      "bytes":  370,
+                      "sha256":  "3987b7bc9e3399529cf817cb531e0610161e4f1316eea4e6d28d4d7d7ef26b22"
+                  },
+                  {
+                      "path":  "locale/zh.json",
+                      "bytes":  335,
+                      "sha256":  "5dc039a9674a5664d7da84d90525c2f30e8795c93c92dcb3f7aad849a562d3fa"
+                  },
+                  {
+                      "path":  "NOTICE",
+                      "bytes":  555,
+                      "sha256":  "e41fcb1db84b67cc2d151249079a8b0e818c71d8c1e810994022fa32a198d7e3"
+                  },
+                  {
+                      "path":  "package.json",
+                      "bytes":  1292,
+                      "sha256":  "dff206066db928bb935ccd415903486c35de1a3a1137ef7716f8a20ac25d7159"
+                  },
+                  {
+                      "path":  "README.md",
+                      "bytes":  11329,
+                      "sha256":  "5f2a09c427b1cdb09a55e23487cd6247a8c323a305a7204739b981dc80e49c96"
+                  }
+              ],
+    "excludedLocalMaterials":  [
+                                   {
+                                       "localPath":  ".research/ds/",
+                                       "category":  "Extracted reference packages from installed third-party DSH application",
+                                       "topLevelPackageDirectories":  31,
+                                       "recursiveDirectories":  141,
+                                       "files":  760,
+                                       "bytes":  12123782,
+                                       "included":  false,
+                                       "reason":  "Third-party program source; redistribution rights are not held by this project. Not covered by this repository license."
+                                   },
+                                   {
+                                       "localPath":  ".research/dsh-doc-references/",
+                                       "category":  "Copies of third-party/official DSH documentation references",
+                                       "files":  17,
+                                       "bytes":  113835,
+                                       "included":  false,
+                                       "reason":  "Reference documentation is not redistributed here; distilled original notes are in docs/development/05-dsh-api-notes.md."
+                                   },
+                                   {
+                                       "localPath":  "DSH host session JSONL, raw tool traces and local profile/runtime state",
+                                       "category":  "Private raw conversation and machine-specific data",
+                                       "included":  false,
+                                       "reason":  "Contains user conversations, local paths and private runtime state. Not part of the public engineering handoff; curated sanitized records replace it."
+                                   },
+                                   {
+                                       "localPath":  "Original uncropped screenshots and larger local crops",
+                                       "category":  "Unredacted desktop captures",
+                                       "included":  false,
+                                       "reason":  "May show unrelated personal sessions or panel data. Public evidence contains only plugin-focused sanitized crops."
+                                   },
+                                   {
+                                       "localPath":  ".research/pkg-list.err",
+                                       "category":  "Transient shell stderr output",
+                                       "bytes":  712,
+                                       "included":  false,
+                                       "reason":  "Shell formatting noise; no handoff information. The useful package listing is archived under research-tools."
+                                   }
+                               ],
+    "provenance":  {
+                       "copiedIdenticallyFromLocalResearch":  [
+                                                                  {
+                                                                      "source":  ".research/asar-probe.js",
+                                                                      "archivedAs":  "docs/development/research-tools/asar-probe.js"
+                                                                  },
+                                                                  {
+                                                                      "source":  ".research/pkg-list.txt",
+                                                                      "archivedAs":  "docs/development/research-tools/pkg-list.txt"
+                                                                  }
+                                                              ],
+                       "screenshotEvidence":  "Derived locally from DSH Desktop screenshots; cropped to plugin-related UI and upscaled for readability. Source originals are intentionally not committed.",
+                       "staticCheckSnapshot":  "docs/development/evidence/checks-2026-12-30.txt"
+                   }
+}

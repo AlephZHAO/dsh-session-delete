@@ -1,0 +1,15 @@
+dsh-session-delete archive static checks
+checked_at=2026-12-30 01:53:34 +08:00
+cwd=D:\dsh-workspaces\df\dsh-session-delete
+code_baseline=64a67df
+
+node --version => v24.22.3 (exit=0)
+
+node --check index.js => (no output) (exit=0)
+node --check client.js => (no output) (exit=0)
+node --check docs/development/research-tools/asar-probe.js => (no output) (exit=0)
+
+package metadata => package=@alephzhao/dsh-session-delete@1.0.0 license=CC-BY-NC-SA-4.0 engines.dsh=^0.3.0-rc.4 (exit=0)
+runtime tracked files unchanged vs HEAD => exit=0
+
+NOTE: these are syntax/metadata checks, not end-to-end deletion tests.

@@ -193,6 +193,16 @@ node -e "JSON.parse(require('fs').readFileSync('package.json','utf8'))"
 | `LICENSE` | CC BY-NC-SA 4.0 完整许可证文本 |
 | `NOTICE` | 版权与许可归属说明 |
 
+## 工程交接与开发记录
+
+插件运行时实现仍保持 1.0.0 发布时的行为；开发过程中形成的架构说明、实现与排障记录、验证证据、维护指南、DSH API 笔记和本地研究脚本，已整理在仓库的 [开发交接手册](HANDOFF.md)（入口）与 [`docs/development/`](docs/development/)（详细材料）。
+
+交接包只发行本项目原创的记录与经过隐私裁剪的证据；从本机 DSH 安装包提取的第三方源码、官方文档副本、原始会话日志和未裁剪的桌面截图**没有**提交到仓库，原因与统计见交接手册。归档文件清单与 SHA-256 可用仓库自带的脚本复核：
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\docs\development\verify-archive.ps1
+```
+
 ## 参与贡献
 
 欢迎提交 Issue 和 Pull Request：<https://github.com/AlephZHAO/dsh-session-delete/issues>

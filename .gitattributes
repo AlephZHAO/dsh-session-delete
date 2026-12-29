@@ -1,0 +1,4 @@
+# Keep text bytes and the archive manifest's SHA-256 values stable on every platform.
+* text=auto eol=lf
+*.png binary
+docs/development/research-tools/pkg-list.txt binary
